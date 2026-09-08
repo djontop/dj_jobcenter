@@ -1,7 +1,7 @@
 fx_version 'cerulean'
 game 'gta5'
 
-author 'DJONTOP_143
+author 'DJONTOP_143'
 description 'Job Center with ox_lib and ox_target'
 version '1.0.0'
 
